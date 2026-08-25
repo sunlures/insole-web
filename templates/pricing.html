@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}料金{% endblock %}
+{% block content %}
+<h1>料金プラン</h1>
+<div class="plan-card">
+  <div>スタンダードプラン</div>
+  <div class="price">月額料金</div>
+  <p class="lead">左右別パラメータ・純正インソール参照・ライブプレビューを含む全機能が使えます。</p>
+  {% if user %}
+    <form method="post" action="/checkout">
+      <button class="primary" type="submit">このプランに登録する</button>
+    </form>
+  {% else %}
+    <a class="cta" href="/signup">まずアカウントを作成する</a>
+  {% endif %}
+</div>
+{% endblock %}

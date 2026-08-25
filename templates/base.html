@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}インソール生成サービス{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">インソール生成サービス</a>
+    <nav>
+      {% if user %}
+        <a href="/dashboard">マイページ</a>
+        <form action="/logout" method="post" class="inline-form"><button type="submit">ログアウト</button></form>
+      {% else %}
+        <a href="/pricing">料金</a>
+        <a href="/login">ログイン</a>
+        <a href="/signup" class="cta">はじめる</a>
+      {% endif %}
+    </nav>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

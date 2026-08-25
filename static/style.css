@@ -1,0 +1,99 @@
+:root {
+  --bg: #f7f6f2;
+  --surface: #ffffff;
+  --text: #1c2128;
+  --muted: #666f7a;
+  --border: #e0dccf;
+  --accent: #2e5c88;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 28px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.site-header .brand {
+  font-weight: 700;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.site-header nav { display: flex; align-items: center; gap: 18px; }
+.site-header nav a { color: var(--text); text-decoration: none; }
+.site-header nav a.cta {
+  background: var(--accent);
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 4px;
+}
+
+.inline-form { display: inline; }
+.inline-form button {
+  background: none; border: none; color: var(--text);
+  font: inherit; cursor: pointer; padding: 0;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+h1 { font-size: 1.7rem; margin: 0 0 8px; }
+p.lead { color: var(--muted); margin: 0 0 28px; }
+
+form.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+label { font-size: 0.9rem; color: var(--muted); }
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font: inherit;
+}
+
+button.primary {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 11px 16px;
+  border-radius: 4px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.message { padding: 10px 14px; border-radius: 4px; margin-bottom: 18px; font-size: 0.92rem; }
+.message.error { background: #fbe7e5; color: #8a2c22; }
+.message.info { background: #e6f0e9; color: #2b5e3f; }
+
+.plan-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 28px;
+  text-align: center;
+}
+.plan-card .price { font-size: 2rem; font-weight: 700; margin: 8px 0 20px; }
